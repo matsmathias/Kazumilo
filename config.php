@@ -3,9 +3,9 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-$host = 'localhost';
-$dbname = 'qenp_db';
-$username = 'root';
+$host = 'sql301.infinityfree.com';
+$dbname = 'if0_43805419_db';
+$username = 'if0_43805419';
 $password = ''; // Default empty password for XAMPP/WAMP
 
 try {
